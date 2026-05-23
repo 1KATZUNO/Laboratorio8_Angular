@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Agenda.Angular/Agenda.Angular.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

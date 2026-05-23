@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Angular / Node
+node_modules
+dist
+.angular
+*.log
+npm-debug.log*
+.nyc_output
+coverage
